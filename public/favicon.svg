@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fg-ice" x1="8" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ff2ff"/>
+      <stop offset="55%" stop-color="#22c7ff"/>
+      <stop offset="100%" stop-color="#1768ff"/>
+    </linearGradient>
+    <linearGradient id="fg-crimson" x1="18" y1="30" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2e4c"/>
+      <stop offset="100%" stop-color="#b80f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#070a11"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#1e2d47" stroke-width="2"/>
+  <path d="M17 13H50L44 23H28V30H43L38 39H28V52L17 48V13Z" fill="url(#fg-ice)"/>
+  <path d="M40 34L52 24L45 49L35 44L40 34Z" fill="url(#fg-crimson)" opacity="0.92"/>
+</svg>

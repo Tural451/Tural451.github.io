@@ -1,0 +1,42 @@
+:root {
+  /* Core dark obsidian surface system */
+  --bg-void: #05070c;
+  --bg-base: #070a12;
+  --bg-elevated: #0c111d;
+  --bg-card: #101727;
+  --bg-card-hover: #141d31;
+
+  /* Frost & Crimson indie horror accents */
+  --accent-ice: #38e8ff;
+  --accent-ice-soft: rgba(56, 232, 255, 0.14);
+  --accent-ice-glow: rgba(56, 232, 255, 0.38);
+  --accent-crimson: #ff2e4c;
+  --accent-crimson-deep: #b80f2e;
+  --accent-crimson-soft: rgba(255, 46, 76, 0.14);
+  --accent-crimson-glow: rgba(255, 46, 76, 0.42);
+  --accent-amber: #ffaa44;
+
+  /* Ink & borders */
+  --text-primary: #f4f7fc;
+  --text-secondary: #a2b1c9;
+  --text-muted: #6f7f99;
+  --border-subtle: rgba(154, 193, 255, 0.12);
+  --border-strong: rgba(56, 232, 255, 0.34);
+
+  /* Typography */
+  --font-display: 'Unbounded', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & depth */
+  --container-max: 1240px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow-card: 0 22px 60px rgba(0, 0, 0, 0.55);
+  --shadow-glow-crimson: 0 12px 38px rgba(255, 46, 76, 0.34);
+  --shadow-glow-ice: 0 12px 34px rgba(56, 232, 255, 0.24);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}

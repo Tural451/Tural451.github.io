@@ -1,0 +1,27 @@
+{
+  "name": "FROZZY GAMES",
+  "short_name": "Frozzy Games",
+  "description": "Официальный игровой портал независимого разработчика Frozzy Games — 3D-хоррор ПЕТРИККК: КАПУСТОНЬКО и будущие инди-проекты.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06080d",
+  "theme_color": "#06080d",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

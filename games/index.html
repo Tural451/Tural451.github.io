@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мои игры — Каталог проектов | FROZZY GAMES (FrozzyGames)</title>
+    <meta
+      name="description"
+      content="Все игры студии FrozzyGames (FROZZY GAMES): скачать бесплатно 3D-хоррор ПЕТРИККК: КАПУСТОНЬКО и следить за новыми проектами в разработке."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#06080d" />
+    <link rel="canonical" href="https://tural451.github.io/games/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FROZZY GAMES" />
+    <meta property="og:title" content="Мои игры — FROZZY GAMES" />
+    <meta
+      property="og:description"
+      content="Каталог инди-игр Frozzy Games. Скачай 3D-хоррор ПЕТРИККК: КАПУСТОНЬКО для Windows x64."
+    />
+    <meta property="og:url" content="https://tural451.github.io/games/" />
+    <meta property="og:image" content="https://tural451.github.io/images/og-frozzy-games.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="/" class="brand-link">
+          <img src="/images/frozzy-emblem.webp" alt="FROZZY GAMES" width="38" height="38" />
+          <span>FROZZY <span class="brand-accent">GAMES</span></span>
+        </a>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-links">
+            <li><a href="/">Главная</a></li>
+            <li><a href="/games/" class="is-active">Мои игры</a></li>
+            <li><a href="/games/petrik/">Петрик</a></li>
+            <li><a href="/#news">Новинки</a></li>
+            <li><a href="/#about">Обо мне</a></li>
+            <li><a href="/#socials">Соцсети</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <a href="/donate/" class="btn btn-primary btn-sm">Поддержать</a>
+          <button id="burgerBtn" class="burger-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-label="Мобильное меню">
+      <a href="/">Главная</a>
+      <a href="/games/">Мои игры</a>
+      <a href="/games/petrik/">ПЕТРИККК: КАПУСТОНЬКО</a>
+      <a href="/donate/">Поддержать автора</a>
+      <a href="https://t.me/razrabbrb" target="_blank" rel="noopener noreferrer">Telegram (@razrabbrb)</a>
+    </div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="/">FROZZY GAMES</a>
+            <span>/</span>
+            <span>Мои игры</span>
+          </nav>
+
+          <div class="section-header" data-reveal>
+            <div>
+              <div class="section-kicker">Библиотека студии</div>
+              <h1 class="section-title">ВСЕ ИГРЫ FROZZY GAMES</h1>
+            </div>
+            <p class="section-desc">
+              Релизы с готовыми сборками для скачивания и предстоящие разработки студии.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Фильтр игр">
+            <button type="button" class="filter-pill is-active" data-filter="all">Все проекты</button>
+            <button type="button" class="filter-pill" data-filter="released">Доступны сейчас</button>
+            <button type="button" class="filter-pill" data-filter="upcoming">В разработке</button>
+          </div>
+
+          <div class="games-grid">
+            <article class="game-card game-card--horror" data-category="released" data-reveal>
+              <div class="game-card-media">
+                <img src="/images/petrik-cover.webp" alt="Обложка ПЕТРИККК: КАПУСТОНЬКО" width="1280" height="720" />
+                <div class="game-card-overlay">
+                  <span class="tag tag-horror">3D Horror</span>
+                  <span class="tag tag-ice">Релиз • 5 глав</span>
+                </div>
+              </div>
+              <div class="game-card-body">
+                <h2 class="game-card-title">ПЕТРИККК: КАПУСТОНЬКО</h2>
+                <p class="game-card-desc">
+                  Атмосферный инди-хоррор от первого лица на Godot 4: мрачный ночной лес, поиск капусточек, улики
+                  исчезновения, 3D-преследователи, хатинка и полная концовка из пяти глав.
+                </p>
+                <div class="spotlight-specs" style="margin-bottom: 0">
+                  <span class="tag tag-horror">3D Horror</span>
+                  <span class="tag">Windows x64</span>
+                  <span class="tag">110.4 МБ ZIP</span>
+                </div>
+                <div class="game-card-footer">
+                  <a href="/games/petrik/" class="btn btn-primary btn-sm">Открыть страницу игры</a>
+                  <a
+                    href="https://github.com/Tural451/Tural451.github.io/releases/download/v1.0/Petrikkkk_Kapustonko_Win64.zip"
+                    download="Petrikkkk_Kapustonko_Win64.zip"
+                    data-download-zip
+                    class="btn btn-glass btn-sm"
+                  >
+                    Скачать ZIP
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="upcoming" data-reveal>
+              <div class="game-card-media">
+                <img src="/images/next-project-teaser.webp" alt="Следующий проект FROZZY GAMES" width="1280" height="720" />
+                <div class="game-card-overlay">
+                  <span class="tag tag-dev">В разработке</span>
+                  <span class="tag">Скоро анонс</span>
+                </div>
+              </div>
+              <div class="game-card-body">
+                <h2 class="game-card-title">НОВЫЙ ПРОЕКТ #02</h2>
+                <p class="game-card-desc">
+                  В разработке новая инди-игра от Frozzy: свежая локация, улучшенное освещение, физика и сюжетные
+                  сцены. Подписывайся на Telegram и YouTube, чтобы увидеть первый тизер.
+                </p>
+                <div class="spotlight-specs" style="margin-bottom: 0">
+                  <span class="tag tag-dev">Прототип</span>
+                  <span class="tag">Godot 4 &amp; Blender</span>
+                </div>
+                <div class="game-card-footer">
+                  <a href="https://t.me/razrabbrb" target="_blank" rel="noopener noreferrer" class="btn btn-ice btn-sm">
+                    Следить в Telegram
+                  </a>
+                  <a href="https://www.youtube.com/@frozzyy17" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                    YouTube канал
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="border-top: none; padding-top: 0">
+          <span>© 2026 Frozzy Games</span>
+          <a href="/">← На главную FROZZY GAMES</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/scripts/main.js"></script>
+    <script type="module" src="/src/scripts/download.js"></script>
+  </body>
+</html>
